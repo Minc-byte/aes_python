@@ -2,7 +2,7 @@
 # Module Name   : FTDI_dev
 # Designer      : Inc
 # Ver           : v1
-# History       :
+# History       : Mar 2026
 #
 #-------------------------------------------------------
 import ftd2xx

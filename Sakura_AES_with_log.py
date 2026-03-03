@@ -2,7 +2,7 @@
 # Module Name   : Sakura AES class
 # Author        : Inc
 # Revision      : v2
-# DoR           : Aug 21
+# DoR           : Mar 2026
 # History       : <FINAL WORKING MODEL>
 #                 [v2] Added AES 128 Golden Model
 #
